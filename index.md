@@ -71,7 +71,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <div class="project-grid">
     <div class="project-card" data-gh="JoernBerkefeld/chrome-sfmc-ux-tools">
       <div class="project-title">SFMC UX Tools</div>
-      <p class="project-desc">A Chrome extension that makes Marketing Cloud easier to work in: AMPscript and SSJS help in its code editors, readable keys instead of random ones, and a list of transactional SMS, push and OTT messages, which Marketing Cloud itself has no place for.</p>
+      <p class="project-desc">A Chrome extension with quiet fixes inside Marketing Cloud's own screens: search data extension records on any field, delete in Mobile Studio, links to send to a coworker, a list of transactional SMS, push and OTT messages, and help with AMPscript, SSJS and Handlebars in its code editors.</p>
       <div class="project-tags"><span class="project-tag">Chrome</span><span class="project-tag">SFMC</span></div>
       <div class="project-links">
         <a class="project-link" href="https://chromewebstore.google.com/detail/icngdchkbniamebbmhebciohjimfmjej" target="_blank" rel="noopener">{% include icons/link.svg %} Chrome Web Store</a>
