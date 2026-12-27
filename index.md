@@ -110,6 +110,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       <div class="project-tags"><span class="project-tag">Pipeline</span><span class="project-tag">CI/CD</span></div>
       <div class="project-links">
         <a class="project-link" href="https://sfmc.guide/tools/mcdev-pipeline-builder/" target="_blank" rel="noopener">{% include icons/link.svg %} Website</a>
+        <a class="project-link" href="https://youtu.be/gUvLH2na0rU" target="_blank" rel="noopener">{% include icons/play.svg %} Watch the intro</a>
       </div>
     </div>
     <div class="project-card">
@@ -144,6 +145,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       <div class="project-links">
         <a class="project-link" href="https://marketplace.visualstudio.com/items?itemName=joernberkefeld.sfmc-data" target="_blank" rel="noopener">{% include icons/vscode.svg %} Marketplace</a>
         <a class="project-link" href="https://github.com/JoernBerkefeld/vscode-sfmc-dataloader" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
+        <a class="project-link" href="https://youtu.be/AUb4JDuerQo" target="_blank" rel="noopener">{% include icons/play.svg %} Watch the intro</a>
       </div>
     </div>
     <div class="project-card">
@@ -158,6 +160,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
       <div class="project-links">
         <a class="project-link" href="https://github.com/JoernBerkefeld/sfmc-dataloader-app" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
+        <a class="project-link" href="https://youtu.be/I2UjbzWN8Mo" target="_blank" rel="noopener">{% include icons/play.svg %} Watch the intro</a>
       </div>
     </div>
   </div>
@@ -217,6 +220,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       <div class="project-links">
         <a class="project-link" href="https://marketplace.visualstudio.com/items?itemName=joernberkefeld.sfmc-language" target="_blank" rel="noopener">{% include icons/vscode.svg %} Marketplace</a>
         <a class="project-link" href="https://github.com/JoernBerkefeld/vscode-sfmc-language" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
+        <a class="project-link" href="https://youtu.be/uxhDgfQoBLk" target="_blank" rel="noopener">{% include icons/play.svg %} Watch the intro</a>
       </div>
     </div>
     <div class="project-card">
