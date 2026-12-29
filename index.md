@@ -19,6 +19,10 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
         {% include icons/github.svg %}
         GitHub
       </a>
+      <a class="btn btn-secondary" href="https://www.youtube.com/@J%C3%B6rnBerkefeld" target="_blank" rel="noopener">
+        {% include icons/youtube.svg %}
+        YouTube
+      </a>
       <a class="btn btn-secondary" href="https://marketplace.visualstudio.com/publishers/joernberkefeld" target="_blank" rel="noopener">
         {% include icons/vscode.svg %}
         Marketplace
@@ -70,6 +74,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <p class="section-intro">The new star: the best of my other tools, built right into Marketing Cloud's own screens. Install it in Chrome and there is nothing else to set up.</p>
   <div class="project-grid">
     <div class="project-card" data-gh="JoernBerkefeld/chrome-sfmc-ux-tools">
+      {% include video-cover.html id="LCsn408UYbo" title="SFMC UX Tools: fills the gaps in Marketing Cloud" image="ux-tools-intro.jpg" %}
       <div class="project-title">SFMC UX Tools</div>
       <p class="project-desc">A Chrome extension with quiet fixes inside Marketing Cloud's own screens: search data extension records on any field, delete in Mobile Studio, links to send to a coworker, a list of transactional SMS, push and OTT messages, and help with AMPscript, SSJS and Handlebars in its code editors.</p>
       <div class="project-tags"><span class="project-tag">Chrome</span><span class="project-tag">SFMC</span></div>
@@ -105,12 +110,12 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
+      {% include video-cover.html id="gUvLH2na0rU" title="SFMC DevTools Pipeline Builder intro" image="pipeline-builder-intro.jpg" %}
       <div class="project-title">SFMC DevTools Pipeline Builder</div>
       <p class="project-desc">Client-side wizard that turns your <code>.mcdevrc.json</code> into a git-based mcdev deployment pipeline plus a matching <code>.mcdev-validations.js</code> — entirely in your browser.</p>
       <div class="project-tags"><span class="project-tag">Pipeline</span><span class="project-tag">CI/CD</span></div>
       <div class="project-links">
         <a class="project-link" href="https://sfmc.guide/tools/mcdev-pipeline-builder/" target="_blank" rel="noopener">{% include icons/link.svg %} Website</a>
-        <a class="project-link" href="https://youtu.be/gUvLH2na0rU" target="_blank" rel="noopener">{% include icons/play.svg %} Watch the intro</a>
       </div>
     </div>
     <div class="project-card">
@@ -139,16 +144,17 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
+      {% include video-cover.html id="AUb4JDuerQo" title="SFMC Data Loader for VS Code intro" image="data-loader-vscode-intro.jpg" %}
       <div class="project-title">SFMC Data Loader for VS Code</div>
       <p class="project-desc">Load and export Data Extension records directly from the VS Code editor.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span></div>
       <div class="project-links">
         <a class="project-link" href="https://marketplace.visualstudio.com/items?itemName=joernberkefeld.sfmc-data" target="_blank" rel="noopener">{% include icons/vscode.svg %} Marketplace</a>
         <a class="project-link" href="https://github.com/JoernBerkefeld/vscode-sfmc-dataloader" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
-        <a class="project-link" href="https://youtu.be/AUb4JDuerQo" target="_blank" rel="noopener">{% include icons/play.svg %} Watch the intro</a>
       </div>
     </div>
     <div class="project-card">
+      {% include video-cover.html id="I2UjbzWN8Mo" title="SFMC Data Loader app intro" image="data-loader-app-intro.jpg" %}
       <div class="project-title">SFMC Data Loader App</div>
       <p class="project-desc">A cross-platform desktop application for bulk Data Extension imports and exports.</p>
       <div class="project-tags"><span class="project-tag">Desktop</span></div>
@@ -160,7 +166,6 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
       <div class="project-links">
         <a class="project-link" href="https://github.com/JoernBerkefeld/sfmc-dataloader-app" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
-        <a class="project-link" href="https://youtu.be/I2UjbzWN8Mo" target="_blank" rel="noopener">{% include icons/play.svg %} Watch the intro</a>
       </div>
     </div>
   </div>
@@ -214,13 +219,13 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <p class="section-intro">Editor smarts and AI integration for AMPscript and SSJS.</p>
   <div class="project-grid">
     <div class="project-card">
+      {% include video-cover.html id="uxhDgfQoBLk" title="SFMC Language Service intro" image="language-service-intro.jpg" %}
       <div class="project-title">SFMC Language for VS Code</div>
       <p class="project-desc">A VS Code extension bringing syntax highlighting, autocompletion, hover docs, diagnostics, and built-in formatting for AMPscript, SSJS, and Handlebars to Salesforce Marketing Cloud Engagement+Next — powered by ssjs.guide.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span><span class="project-tag">SFMC</span></div>
       <div class="project-links">
         <a class="project-link" href="https://marketplace.visualstudio.com/items?itemName=joernberkefeld.sfmc-language" target="_blank" rel="noopener">{% include icons/vscode.svg %} Marketplace</a>
         <a class="project-link" href="https://github.com/JoernBerkefeld/vscode-sfmc-language" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
-        <a class="project-link" href="https://youtu.be/uxhDgfQoBLk" target="_blank" rel="noopener">{% include icons/play.svg %} Watch the intro</a>
       </div>
     </div>
     <div class="project-card">

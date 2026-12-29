@@ -10,7 +10,7 @@ sitemap: false
 
 # Privacy & Cookie Policy
 
-_Last updated: 2026-07-10_
+_Last updated: 2026-12-29_
 
 This page explains what data joernberkefeld.com collects, which cookies are used,
 and how you stay in control.
@@ -57,6 +57,15 @@ statistics such as pages viewed, approximate location (derived from IP, which
 Google truncates), device type, and referring site. No advertising or
 personalisation signals are enabled. Data may be processed by Google in
 accordance with the
+[Google Privacy Policy](https://policies.google.com/privacy).
+
+## Videos
+
+Some project cards show the title picture of a video. The picture comes from this
+site. Only when you click it does the player load from YouTube (Google Ireland
+Ltd.), in its privacy-enhanced mode (`youtube-nocookie.com`). Google then
+receives your IP address and technical data about your browser, and may store data
+in your browser. If you do not click, nothing is sent to YouTube. See the
 [Google Privacy Policy](https://policies.google.com/privacy).
 
 ## Changing or withdrawing consent

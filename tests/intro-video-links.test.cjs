@@ -8,6 +8,7 @@ const { test } = require('node:test');
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.md'), 'utf8');
 
 const intros = {
+  'SFMC UX Tools': 'LCsn408UYbo',
   'SFMC Language for VS Code': 'uxhDgfQoBLk',
   'SFMC DevTools Pipeline Builder': 'gUvLH2na0rU',
   'SFMC Data Loader for VS Code': 'AUb4JDuerQo',
@@ -15,10 +16,24 @@ const intros = {
 };
 
 for (const [title, id] of Object.entries(intros)) {
-  test(`${title} links its own intro video`, () => {
+  test(`${title} shows its own intro video`, () => {
     const card = html
-      .split('<div class="project-card">')
+      .split('<div class="project-card"')
       .find((part) => part.includes(`<div class="project-title">${title}</div>`));
-    assert.deepEqual(card.match(/youtu\.be\/[\w-]{11}/g), [`youtu.be/${id}`]);
+    const covers = [...card.matchAll(/video-cover\.html id="([\w-]{11})" title="[^"]+" image="([^"]+)"/g)];
+    assert.deepEqual(covers.map((cover) => cover[1]), [id]);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets', 'img', 'videos', covers[0][2])));
   });
 }
+
+test('the buttons at the top link the YouTube channel', () => {
+  const buttons = html.split('<div class="hero-cta">')[1].split('</div>')[0];
+  assert.match(buttons, /href="https:\/\/www\.youtube\.com\/@J%C3%B6rnBerkefeld"/);
+});
+
+test('YouTube is only loaded by the click handler', () => {
+  const root = path.join(__dirname, '..');
+  const include = fs.readFileSync(path.join(root, '_includes', 'video-cover.html'), 'utf8');
+  assert.doesNotMatch(include + html, /<iframe|ytimg|youtube-nocookie/);
+  assert.match(fs.readFileSync(path.join(root, 'assets', 'js', 'video.js'), 'utf8'), /youtube-nocookie\.com\/embed/);
+});

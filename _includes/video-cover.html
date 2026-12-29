@@ -1,0 +1,10 @@
+{%- comment -%}
+Title picture of an intro video. A click opens the player in an overlay
+(assets/js/video.js); nothing is loaded from YouTube before that. Without
+JavaScript it is a normal link to YouTube.
+Usage: {% include video-cover.html id="<YouTube ID>" title="<video title>" image="<file in assets/img/videos>" %}
+{%- endcomment -%}
+<a class="video-cover" href="https://youtu.be/{{ include.id }}" target="_blank" rel="noopener" data-video-id="{{ include.id }}" data-video-title="{{ include.title }}" aria-label="Play video: {{ include.title }}">
+  <img src="{{ '/assets/img/videos/' | append: include.image | relative_url }}" alt="" width="800" height="450" loading="lazy">
+  <span class="video-cover-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+</a>

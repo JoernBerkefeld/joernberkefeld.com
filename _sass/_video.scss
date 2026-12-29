@@ -1,0 +1,87 @@
+// ── Intro videos: title picture on a card, player in an overlay ───────────────
+
+.video-cover {
+  position: relative;
+  display: block;
+  // reach the edges of the card
+  margin: (-$space-5) (-$space-6) $space-1;
+  border-radius: $radius-lg $radius-lg 0 0;
+  overflow: hidden;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  &:focus-visible {
+    outline: 3px solid $accent-primary;
+    outline-offset: 2px;
+  }
+}
+
+.video-cover-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 4rem;
+  transform: translate(-50%, -50%);
+  border: 2px solid #fff;
+  border-radius: $radius-full;
+  color: #fff;
+  background-color: rgba(#000, 0.6);
+  transition: background-color $transition-fast;
+
+  .video-cover:hover &,
+  .video-cover:focus-visible & {
+    background-color: $accent-primary;
+  }
+
+  svg {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+
+.video-overlay {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+
+  &[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &::backdrop {
+    background-color: rgba($text-primary, 0.88);
+  }
+}
+
+.video-overlay-frame {
+  // as wide as possible while the close button stays free above the player
+  // unquote: pass the formula through as it is, whatever Sass version builds the site
+  width: unquote("min(1280px, 94vw, calc((100vh - 9rem) * 1.7778))");
+  aspect-ratio: 16 / 9;
+  background-color: #000;
+  box-shadow: $shadow-lg;
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
