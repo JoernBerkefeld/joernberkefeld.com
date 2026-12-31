@@ -10,6 +10,7 @@ const html = fs.readFileSync(path.join(__dirname, '..', 'index.md'), 'utf8');
 const intros = {
   'SFMC UX Tools': 'LCsn408UYbo',
   'SFMC Language for VS Code': 'uxhDgfQoBLk',
+  'SFMC DevTools for VS Code': 'YQCxPBjdqgU',
   'SFMC DevTools Pipeline Builder': 'gUvLH2na0rU',
   'SFMC Data Loader for VS Code': 'AUb4JDuerQo',
   'SFMC Data Loader App': 'I2UjbzWN8Mo',

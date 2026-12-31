@@ -101,6 +101,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
+      {% include video-cover.html id="YQCxPBjdqgU" title="SFMC DevTools for VS Code intro" image="sfmc-devtools-vscode-intro.jpg" %}
       <div class="project-title">SFMC DevTools for VS Code</div>
       <p class="project-desc">A graphical VS Code interface for mcdev — retrieve and deploy SFMC metadata without touching the command line.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span></div>
