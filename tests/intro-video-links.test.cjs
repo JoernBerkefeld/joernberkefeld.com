@@ -14,13 +14,15 @@ const intros = {
   'SFMC DevTools Pipeline Builder': 'gUvLH2na0rU',
   'SFMC Data Loader for VS Code': 'AUb4JDuerQo',
   'SFMC Data Loader App': 'I2UjbzWN8Mo',
+  'MCP Server for mcdev': 'q44tv3qcRAg',
+  'MCP Server for SFMC': 'V54HeK2t0sQ',
 };
 
 for (const [title, id] of Object.entries(intros)) {
   test(`${title} shows its own intro video`, () => {
     const card = html
       .split('<div class="project-card"')
-      .find((part) => part.includes(`<div class="project-title">${title}</div>`));
+      .find((part) => part.split('</div>')[0].endsWith(`>${title}`));
     const covers = [...card.matchAll(/video-cover\.html id="([\w-]{11})" title="[^"]+" image="([^"]+)"/g)];
     assert.deepEqual(covers.map((cover) => cover[1]), [id]);
     assert.ok(fs.existsSync(path.join(__dirname, '..', 'assets', 'img', 'videos', covers[0][2])));

@@ -120,12 +120,22 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
-      <div class="project-title">eslint-plugin-mcdev</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/eslint-plugin-mcdev.svg' | relative_url }}" alt="" width="32" height="32">eslint-plugin-mcdev</div>
       <p class="project-desc">Runs your mcdev metadata validations as ESLint diagnostics — lint retrieved SFMC metadata in CI and in VS Code using your existing .mcdev-validations.js.</p>
       <div class="project-tags"><span class="project-tag">ESLint</span><span class="project-tag">SFMC</span></div>
       <div class="project-links">
         <a class="project-link" href="https://www.npmjs.com/package/eslint-plugin-mcdev" target="_blank" rel="noopener">{% include icons/npm.svg %} npm</a>
         <a class="project-link" href="https://github.com/JoernBerkefeld/eslint-plugin-mcdev" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
+      </div>
+    </div>
+    <div class="project-card">
+      {% include video-cover.html id="q44tv3qcRAg" title="MCP Server for mcdev intro" image="mcdev-mcp-intro.jpg" %}
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/mcp-server-mcdev.svg' | relative_url }}" alt="" width="32" height="32">MCP Server for mcdev</div>
+      <p class="project-desc">A Model Context Protocol server that lets AI assistants run mcdev for you, check your mcdev config, and search the mcdev documentation.</p>
+      <div class="project-tags"><span class="project-tag">MCP</span><span class="project-tag">AI</span></div>
+      <div class="project-links">
+        <a class="project-link" href="https://www.npmjs.com/package/mcp-server-mcdev" target="_blank" rel="noopener">{% include icons/npm.svg %} npm</a>
+        <a class="project-link" href="https://github.com/JoernBerkefeld/mcp-server-mcdev" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
       </div>
     </div>
   </div>
@@ -239,7 +249,8 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
-      <div class="project-title">MCP Server for SFMC</div>
+      {% include video-cover.html id="V54HeK2t0sQ" title="MCP Server for SFMC intro" image="sfmc-mcp-intro.jpg" %}
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/mcp-server-sfmc.svg' | relative_url }}" alt="" width="32" height="32">MCP Server for SFMC</div>
       <p class="project-desc">A Model Context Protocol server that gives AI assistants deep, accurate knowledge of AMPscript, SSJS, and Handlebars for Salesforce Marketing Cloud Engagement+Next.</p>
       <div class="project-tags"><span class="project-tag">MCP</span><span class="project-tag">AI</span></div>
       <div class="project-links">
@@ -322,7 +333,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <h2 class="section-heading">More Tools &amp; Extensions</h2>
   <div class="project-grid">
     <div class="project-card">
-      <div class="project-title">MSO Conditionals</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/mso-conditionals.svg' | relative_url }}" alt="" width="32" height="32">MSO Conditionals</div>
       <p class="project-desc">Hover translations and completion snippets for Outlook (MSO) conditional comments in HTML email.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span><span class="project-tag">Email</span></div>
       <div class="project-links">

@@ -202,6 +202,12 @@
   color: $text-primary;
 }
 
+.project-logo {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+}
+
 .project-badge {
   display: inline-block;
   font-size: $text-xs;
