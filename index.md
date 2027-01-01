@@ -218,9 +218,6 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       <span class="project-badge">Pre-release</span>
       <p class="project-desc">Retrieve, deploy, delete and publish Data 360 (Data Cloud) setup from VS Code, with a preview and a confirmation naming the org and data space before every change, plus a Data Spaces side panel.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span><span class="project-tag">Next</span><span class="project-tag">Data 360</span></div>
-      <div class="project-links">
-        <a class="project-link" href="https://github.com/JoernBerkefeld/vscode-data360" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
-      </div>
     </div>
   </div>
 </section>
@@ -257,6 +254,16 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
         <a class="project-link" href="https://github.com/JoernBerkefeld/mcp-server-sfmc" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
       </div>
     </div>
+    <div class="project-card">
+      <div class="project-title">SQL Converter</div>
+      <p class="project-desc">Turns a SQL query into SSJS, AMPscript or Handlebars lookup code, and lookup code back into SQL. Runs in your browser; also available as an npm package.</p>
+      <div class="project-tags"><span class="project-tag">SQL</span><span class="project-tag">SFMC</span></div>
+      <div class="project-links">
+        <a class="project-link" href="https://sfmc.guide/tools/sql-converter/" target="_blank" rel="noopener">{% include icons/link.svg %} Open the converter</a>
+        <a class="project-link" href="https://www.npmjs.com/package/sfmc-sql-converter" target="_blank" rel="noopener">{% include icons/npm.svg %} npm</a>
+        <a class="project-link" href="https://github.com/JoernBerkefeld/sfmc-sql-converter" target="_blank" rel="noopener">{% include icons/github.svg %} GitHub</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -265,7 +272,8 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <p class="section-intro">Keep SFMC and email code clean, consistent, and error-free.</p>
   <div class="project-grid">
     <div class="project-card">
-      <div class="project-title">eslint-plugin-sfmc</div>
+      {% include video-cover.html id="540jJuzC0Zo" title="eslint-plugin-sfmc intro" image="eslint-sfmc-intro.jpg" %}
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/eslint-plugin-sfmc.svg' | relative_url }}" alt="" width="32" height="32">eslint-plugin-sfmc</div>
       <p class="project-desc">ESLint rules for AMPscript, SSJS, and Handlebars that catch Salesforce Marketing Cloud Engagement+Next mistakes before they ship — powered by ssjs.guide.</p>
       <div class="project-tags"><span class="project-tag">ESLint</span><span class="project-tag">SFMC</span></div>
       <div class="project-links">
@@ -283,7 +291,8 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
-      <div class="project-title">prettier-plugin-sfmc</div>
+      {% include video-cover.html id="R1bzY8N77xI" title="prettier-plugin-sfmc intro" image="prettier-sfmc-intro.jpg" %}
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/prettier-plugin-sfmc.svg' | relative_url }}" alt="" width="32" height="32">prettier-plugin-sfmc</div>
       <p class="project-desc">A Prettier plugin that formats AMPscript, SSJS, and Handlebars consistently for Salesforce Marketing Cloud Engagement+Next — powered by ssjs.guide.</p>
       <div class="project-tags"><span class="project-tag">Prettier</span><span class="project-tag">SFMC</span></div>
       <div class="project-links">
@@ -333,6 +342,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <h2 class="section-heading">More Tools &amp; Extensions</h2>
   <div class="project-grid">
     <div class="project-card">
+      {% include video-cover.html id="YI4Pvj_IZFo" title="MSO Conditionals intro" image="mso-conditionals-intro.jpg" %}
       <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/mso-conditionals.svg' | relative_url }}" alt="" width="32" height="32">MSO Conditionals</div>
       <p class="project-desc">Hover translations and completion snippets for Outlook (MSO) conditional comments in HTML email.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span><span class="project-tag">Email</span></div>

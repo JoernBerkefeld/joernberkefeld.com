@@ -13,6 +13,8 @@ const logos = {
   'MCP Server for mcdev': 'mcp-server-mcdev',
   'MCP Server for SFMC': 'mcp-server-sfmc',
   'MSO Conditionals': 'mso-conditionals',
+  'eslint-plugin-sfmc': 'eslint-plugin-sfmc',
+  'prettier-plugin-sfmc': 'prettier-plugin-sfmc',
 };
 
 for (const [title, name] of Object.entries(logos)) {

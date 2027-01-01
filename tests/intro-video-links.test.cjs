@@ -16,6 +16,9 @@ const intros = {
   'SFMC Data Loader App': 'I2UjbzWN8Mo',
   'MCP Server for mcdev': 'q44tv3qcRAg',
   'MCP Server for SFMC': 'V54HeK2t0sQ',
+  'eslint-plugin-sfmc': '540jJuzC0Zo',
+  'prettier-plugin-sfmc': 'R1bzY8N77xI',
+  'MSO Conditionals': 'YI4Pvj_IZFo',
 };
 
 for (const [title, id] of Object.entries(intros)) {
