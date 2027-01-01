@@ -120,6 +120,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
+      {% include video-cover.html id="5uF9yrwtYfg" title="eslint-plugin-mcdev intro" image="eslint-mcdev-intro.jpg" %}
       <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/eslint-plugin-mcdev.svg' | relative_url }}" alt="" width="32" height="32">eslint-plugin-mcdev</div>
       <p class="project-desc">Runs your mcdev metadata validations as ESLint diagnostics — lint retrieved SFMC metadata in CI and in VS Code using your existing .mcdev-validations.js.</p>
       <div class="project-tags"><span class="project-tag">ESLint</span><span class="project-tag">SFMC</span></div>
