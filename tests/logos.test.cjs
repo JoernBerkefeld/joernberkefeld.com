@@ -15,6 +15,8 @@ const logos = {
   'MSO Conditionals': 'mso-conditionals',
   'eslint-plugin-sfmc': 'eslint-plugin-sfmc',
   'prettier-plugin-sfmc': 'prettier-plugin-sfmc',
+  'SFMC DevTools Pipeline Builder': 'pipeline-builder',
+  'SQL Converter': 'sql-converter',
 };
 
 for (const [title, name] of Object.entries(logos)) {

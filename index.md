@@ -112,7 +112,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
     </div>
     <div class="project-card">
       {% include video-cover.html id="gUvLH2na0rU" title="SFMC DevTools Pipeline Builder intro" image="pipeline-builder-intro.jpg" %}
-      <div class="project-title">SFMC DevTools Pipeline Builder</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/pipeline-builder.svg' | relative_url }}" alt="" width="32" height="32">SFMC DevTools Pipeline Builder</div>
       <p class="project-desc">Client-side wizard that turns your <code>.mcdevrc.json</code> into a git-based mcdev deployment pipeline plus a matching <code>.mcdev-validations.js</code> — entirely in your browser.</p>
       <div class="project-tags"><span class="project-tag">Pipeline</span><span class="project-tag">CI/CD</span></div>
       <div class="project-links">
@@ -256,7 +256,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
-      <div class="project-title">SQL Converter</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/sql-converter.svg' | relative_url }}" alt="" width="32" height="32">SQL Converter</div>
       <p class="project-desc">Turns a SQL query into SSJS, AMPscript or Handlebars lookup code, and lookup code back into SQL. Runs in your browser; also available as an npm package.</p>
       <div class="project-tags"><span class="project-tag">SQL</span><span class="project-tag">SFMC</span></div>
       <div class="project-links">
