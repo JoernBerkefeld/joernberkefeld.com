@@ -13,6 +13,7 @@ const logos = {
   'MCP Server for mcdev': 'mcp-server-mcdev.svg',
   'MCP Server for SFMC': 'mcp-server-sfmc.svg',
   'MSO Conditionals': 'mso-conditionals.svg',
+  'eslint-plugin-mso-email': 'eslint-plugin-mso-email.svg',
   'eslint-plugin-sfmc': 'eslint-plugin-sfmc.svg',
   'prettier-plugin-sfmc': 'prettier-plugin-sfmc.svg',
   'SFMC DevTools Pipeline Builder': 'pipeline-builder.svg',

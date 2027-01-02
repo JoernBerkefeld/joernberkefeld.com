@@ -283,7 +283,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
-      <div class="project-title">eslint-plugin-mso-email</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/eslint-plugin-mso-email.svg' | relative_url }}" alt="" width="32" height="32">eslint-plugin-mso-email</div>
       <p class="project-desc">ESLint rules for HTML email — Outlook (MSO) conditional comments, VML, and layout-table pitfalls.</p>
       <div class="project-tags"><span class="project-tag">ESLint</span><span class="project-tag">Email</span></div>
       <div class="project-links">
