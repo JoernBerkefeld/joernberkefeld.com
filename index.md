@@ -111,7 +111,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
-      {% include video-cover.html id="gUvLH2na0rU" title="SFMC DevTools Pipeline Builder intro" image="pipeline-builder-intro.jpg" %}
+      {% include video-cover.html id="BqrYGxUM00A" title="SFMC DevTools Pipeline Builder intro" image="pipeline-builder-intro.jpg" %}
       <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/pipeline-builder.svg' | relative_url }}" alt="" width="32" height="32">SFMC DevTools Pipeline Builder</div>
       <p class="project-desc">Client-side wizard that turns your <code>.mcdevrc.json</code> into a git-based mcdev deployment pipeline plus a matching <code>.mcdev-validations.js</code> — entirely in your browser.</p>
       <div class="project-tags"><span class="project-tag">Pipeline</span><span class="project-tag">CI/CD</span></div>

@@ -11,7 +11,7 @@ const intros = {
   'SFMC UX Tools': 'LCsn408UYbo',
   'SFMC Language for VS Code': 'uxhDgfQoBLk',
   'SFMC DevTools for VS Code': 'YQCxPBjdqgU',
-  'SFMC DevTools Pipeline Builder': 'gUvLH2na0rU',
+  'SFMC DevTools Pipeline Builder': 'BqrYGxUM00A',
   'SFMC Data Loader for VS Code': 'AUb4JDuerQo',
   'SFMC Data Loader App': 'I2UjbzWN8Mo',
   'MCP Server for mcdev': 'q44tv3qcRAg',
