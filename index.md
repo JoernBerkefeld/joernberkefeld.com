@@ -75,7 +75,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <div class="project-grid">
     <div class="project-card" data-gh="JoernBerkefeld/chrome-sfmc-ux-tools">
       {% include video-cover.html id="LCsn408UYbo" title="SFMC UX Tools: fills the gaps in Marketing Cloud" image="ux-tools-intro.jpg" %}
-      <div class="project-title">SFMC UX Tools</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/sfmc-ux-tools.svg' | relative_url }}" alt="" width="32" height="32">SFMC UX Tools</div>
       <p class="project-desc">A Chrome extension with quiet fixes inside Marketing Cloud's own screens: search data extension records on any field, delete in Mobile Studio, links to send to a coworker, a list of transactional SMS, push and OTT messages, and help with AMPscript, SSJS and Handlebars in its code editors.</p>
       <div class="project-tags"><span class="project-tag">Chrome</span><span class="project-tag">SFMC</span></div>
       <div class="project-links">
@@ -92,7 +92,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <p class="section-intro">Retrieve, deploy, and manage SFMC metadata as code — the de-facto CI/CD toolchain for Marketing Cloud.</p>
   <div class="project-grid">
     <div class="project-card">
-      <div class="project-title">mcdev</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/mcdev.png' | relative_url }}" alt="" width="32" height="32">mcdev</div>
       <p class="project-desc">Command-line tool to manage Salesforce Marketing Cloud metadata across business units — retrieve, deploy, and version everything as code.</p>
       <div class="project-tags"><span class="project-tag">CLI</span><span class="project-tag">CI/CD</span></div>
       <div class="project-links">
@@ -102,7 +102,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
     </div>
     <div class="project-card">
       {% include video-cover.html id="YQCxPBjdqgU" title="SFMC DevTools for VS Code intro" image="sfmc-devtools-vscode-intro.jpg" %}
-      <div class="project-title">SFMC DevTools for VS Code</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/mcdev.png' | relative_url }}" alt="" width="32" height="32">SFMC DevTools for VS Code</div>
       <p class="project-desc">A graphical VS Code interface for mcdev — retrieve and deploy SFMC metadata without touching the command line.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span></div>
       <div class="project-links">
@@ -147,7 +147,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <p class="section-intro">Bulk import and export of Data Extension records for Salesforce Marketing Cloud.</p>
   <div class="project-grid">
     <div class="project-card">
-      <div class="project-title">sfmc-dataloader</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/data-loader.svg' | relative_url }}" alt="" width="32" height="32">sfmc-dataloader</div>
       <p class="project-desc">CLI to bulk load and extract Data Extension rows in Salesforce Marketing Cloud, built for automation.</p>
       <div class="project-tags"><span class="project-tag">CLI</span><span class="project-tag">Data</span></div>
       <div class="project-links">
@@ -157,7 +157,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
     </div>
     <div class="project-card">
       {% include video-cover.html id="AUb4JDuerQo" title="SFMC Data Loader for VS Code intro" image="data-loader-vscode-intro.jpg" %}
-      <div class="project-title">SFMC Data Loader for VS Code</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/data-loader.svg' | relative_url }}" alt="" width="32" height="32">SFMC Data Loader for VS Code</div>
       <p class="project-desc">Load and export Data Extension records directly from the VS Code editor.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span></div>
       <div class="project-links">
@@ -167,7 +167,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
     </div>
     <div class="project-card">
       {% include video-cover.html id="I2UjbzWN8Mo" title="SFMC Data Loader app intro" image="data-loader-app-intro.jpg" %}
-      <div class="project-title">SFMC Data Loader App</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/data-loader.svg' | relative_url }}" alt="" width="32" height="32">SFMC Data Loader App</div>
       <p class="project-desc">A cross-platform desktop application for bulk Data Extension imports and exports.</p>
       <div class="project-tags"><span class="project-tag">Desktop</span></div>
       <div class="project-shots">
@@ -229,7 +229,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <div class="project-grid">
     <div class="project-card">
       {% include video-cover.html id="uxhDgfQoBLk" title="SFMC Language Service intro" image="language-service-intro.jpg" %}
-      <div class="project-title">SFMC Language for VS Code</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/language-service.svg' | relative_url }}" alt="" width="32" height="32">SFMC Language for VS Code</div>
       <p class="project-desc">A VS Code extension bringing syntax highlighting, autocompletion, hover docs, diagnostics, and built-in formatting for AMPscript, SSJS, and Handlebars to Salesforce Marketing Cloud Engagement+Next — powered by ssjs.guide.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span><span class="project-tag">SFMC</span></div>
       <div class="project-links">
@@ -319,7 +319,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
   <p class="section-intro">One-click bundles that install my full SFMC toolset in VS Code.</p>
   <div class="project-grid">
     <div class="project-card">
-      <div class="project-title">SFMC Extension Pack</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/sfmc-extension-pack.png' | relative_url }}" alt="" width="32" height="32">SFMC Extension Pack</div>
       <p class="project-desc">The essential SFMC extensions bundled together for a ready-to-go Marketing Cloud development setup.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span><span class="project-tag">Pack</span></div>
       <div class="project-links">
@@ -328,7 +328,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
       </div>
     </div>
     <div class="project-card">
-      <div class="project-title">SFMC Extension Pack (Expanded)</div>
+      <div class="project-title"><img class="project-logo" src="{{ '/assets/img/logos/sfmc-extension-pack-expanded.png' | relative_url }}" alt="" width="32" height="32">SFMC Extension Pack (Expanded)</div>
       <p class="project-desc">The full toolset — every SFMC extension plus complementary editor tooling for power users.</p>
       <div class="project-tags"><span class="project-tag">VS Code</span><span class="project-tag">Pack</span></div>
       <div class="project-links">
