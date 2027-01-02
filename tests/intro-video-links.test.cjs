@@ -35,7 +35,14 @@ for (const [title, id] of Object.entries(intros)) {
 
 test('the buttons at the top link the YouTube channel', () => {
   const buttons = html.split('<div class="hero-cta">')[1].split('</div>')[0];
-  assert.match(buttons, /href="https:\/\/www\.youtube\.com\/@J%C3%B6rnBerkefeld"/);
+  assert.match(buttons, /href="https:\/\/www\.youtube\.com\/@JoernBerkefeld"/);
+});
+
+test('the header links the YouTube channel, left of GitHub and LinkedIn', () => {
+  const header = fs.readFileSync(path.join(__dirname, '..', '_includes', 'header.html'), 'utf8');
+  const icons = [...header.matchAll(/href="([^"]+)" class="[^"]*--icon"[^>]*aria-label="([^"]+)"/g)];
+  assert.deepEqual(icons.map((icon) => icon[2]), ['YouTube', 'GitHub', 'LinkedIn']);
+  assert.equal(icons[0][1], 'https://www.youtube.com/@JoernBerkefeld');
 });
 
 test('YouTube is only loaded by the click handler', () => {

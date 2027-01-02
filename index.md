@@ -19,7 +19,7 @@ description: "Jörn Berkefeld — Senior Salesforce Technical Architect and open
         {% include icons/github.svg %}
         GitHub
       </a>
-      <a class="btn btn-secondary" href="https://www.youtube.com/@J%C3%B6rnBerkefeld" target="_blank" rel="noopener">
+      <a class="btn btn-secondary" href="https://www.youtube.com/@JoernBerkefeld" target="_blank" rel="noopener">
         {% include icons/youtube.svg %}
         YouTube
       </a>
